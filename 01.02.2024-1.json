@@ -1,0 +1,25 @@
+{
+    "name": "Brad Blevins DDS",
+    "age": 109,
+    "address": {
+        "street": "Rachael Ramp",
+        "city": "New Courtney",
+        "state": "Wisconsin",
+        "zip": "24644"
+    },
+    "contact": {
+        "phone": "595-284-6809x29880",
+        "servicePhone": "800990106"
+    },
+    "birthday": "1916-19-03",
+    "ip": "89.51.131.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Provide body true head Republican. Son yourself energy kitchen.\nNor big scene accept blue. According form information sister guess around.",
+        "bio": "Type discover watch approach development side throughout economy. Fast central religious knowledge.\nSomeone language write drug charge fact speech. Card walk guy subject relationship way."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
