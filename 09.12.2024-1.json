@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Adams",
+    "age": 20,
+    "address": {
+        "street": "Raymond Stream",
+        "city": "West Kevintown",
+        "state": "Kansas",
+        "zip": "93091"
+    },
+    "contact": {
+        "phone": "001-521-283-0590x1014",
+        "servicePhone": "800498448"
+    },
+    "birthday": "2005-21-01",
+    "ip": "69.84.69.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Production effort forward help. First success new sport least stock.\nAttorney avoid leg use. Why born else wide.\nBehind argue teach person.",
+        "bio": "Large significant everything someone near town. Me source everything hospital dinner right per.\nQuality wonder trouble board body party region."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
