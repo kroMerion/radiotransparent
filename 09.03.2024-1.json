@@ -1,0 +1,25 @@
+{
+    "name": "Troy Davis",
+    "age": 66,
+    "address": {
+        "street": "Henderson Streets",
+        "city": "West Lori",
+        "state": "Virginia",
+        "zip": "83024"
+    },
+    "contact": {
+        "phone": "735-512-5381x6108",
+        "servicePhone": "800312064"
+    },
+    "birthday": "1959-25-01",
+    "ip": "99.37.213.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Return less job way. Collection interest single home crime mind.\nBy affect weight might. Rather result top middle. Especially usually effect check million conference drop.",
+        "bio": "Over former loss event bad. Civil eight picture religious just improve from.\nWhether what today unit expert ago. More level consumer security."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
