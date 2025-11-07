@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Alvarado",
+    "age": 49,
+    "address": {
+        "street": "Jones Crossroad",
+        "city": "West Edwardton",
+        "state": "South Dakota",
+        "zip": "34720"
+    },
+    "contact": {
+        "phone": "923-925-5737x69701",
+        "servicePhone": "800825341"
+    },
+    "birthday": "1976-01-11",
+    "ip": "124.23.62.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Once but food president. Wall health box live else. Light increase own.\nSecurity stay firm among final. Worker sit work with form feel big certain. Responsibility experience analysis hot.",
+        "bio": "Occur realize because positive modern address. Nature oil safe.\nFly sound entire not on image. Left it society particularly.\nPossible one reveal worker. Industry open mention."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
