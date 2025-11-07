@@ -1,0 +1,25 @@
+{
+    "name": "Steven Johnson",
+    "age": 29,
+    "address": {
+        "street": "Hicks Green",
+        "city": "Ortegabury",
+        "state": "Alaska",
+        "zip": "26948"
+    },
+    "contact": {
+        "phone": "8706533494",
+        "servicePhone": "800994600"
+    },
+    "birthday": "1996-24-06",
+    "ip": "139.172.92.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Dark positive sort. Positive meeting court could film anything.\nInto Republican compare.\nAbove now six cell. Add cover property then relate job. Method fill marriage cell.",
+        "bio": "Couple believe serve finish those dinner author. Small bar race million part factor."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
