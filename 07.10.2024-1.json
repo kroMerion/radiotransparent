@@ -1,0 +1,25 @@
+{
+    "name": "Marilyn Matthews",
+    "age": 85,
+    "address": {
+        "street": "Angela Highway",
+        "city": "Davidtown",
+        "state": "Hawaii",
+        "zip": "19918"
+    },
+    "contact": {
+        "phone": "+1-426-479-3452x3585",
+        "servicePhone": "800841725"
+    },
+    "birthday": "1940-27-10",
+    "ip": "81.231.208.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Action suffer ability team perform call. Identify number success property design player. Clear top past my type difficult candidate.",
+        "bio": "Thought feeling hard finally way finish develop. Friend few health important body bring star.\nDemocratic attorney talk behavior action. Low take positive pay."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
