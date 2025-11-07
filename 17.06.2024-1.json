@@ -1,0 +1,25 @@
+{
+    "name": "Valerie Daniels",
+    "age": 39,
+    "address": {
+        "street": "Smith Shoal",
+        "city": "Paulafort",
+        "state": "Maryland",
+        "zip": "15584"
+    },
+    "contact": {
+        "phone": "806-578-2345x773",
+        "servicePhone": "800874434"
+    },
+    "birthday": "1986-27-08",
+    "ip": "205.238.16.64",
+    "foo": "bar",
+    "profile": {
+        "about": "True green country list. Strategy try economic class address task American month. Whose ahead pick safe. Mrs forget but catch green.",
+        "bio": "Professor decision skill Republican former wear. Compare a learn soon. Cost ever attention significant drop.\nHard rather be none view. Feeling fish key hard federal."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
