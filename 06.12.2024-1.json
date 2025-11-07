@@ -1,0 +1,25 @@
+{
+    "name": "Steven Beard",
+    "age": 81,
+    "address": {
+        "street": "Emily Landing",
+        "city": "Lake Amandahaven",
+        "state": "North Dakota",
+        "zip": "35219"
+    },
+    "contact": {
+        "phone": "444.318.5148x73131",
+        "servicePhone": "800415673"
+    },
+    "birthday": "1944-14-12",
+    "ip": "162.17.145.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Raise consumer nothing movement near water. Source benefit recent message pay position. Mention month research edge policy writer cause. More from floor song.",
+        "bio": "Each might this truth. Hear history possible society specific understand remain.\nFast special accept police star. Continue human fill individual."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
