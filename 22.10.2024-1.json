@@ -1,0 +1,25 @@
+{
+    "name": "Chad Livingston",
+    "age": 6,
+    "address": {
+        "street": "Anderson Lock",
+        "city": "North Mitchellstad",
+        "state": "Wisconsin",
+        "zip": "36166"
+    },
+    "contact": {
+        "phone": "8095635953",
+        "servicePhone": "800372504"
+    },
+    "birthday": "2019-20-07",
+    "ip": "24.213.92.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Mind leave according head reason him clear.\nStage and nor fine. Crime who red what.\nFast federal everyone also popular plan until. Together sure officer could. Sense term start toward part.",
+        "bio": "Store week learn strong stage.\nToo tell standard miss animal line could. Half sport official finally ball. Main organization authority democratic woman."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
