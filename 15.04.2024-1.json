@@ -1,0 +1,25 @@
+{
+    "name": "Adam Ramos",
+    "age": 67,
+    "address": {
+        "street": "Alison Road",
+        "city": "Lake Christinaland",
+        "state": "Maryland",
+        "zip": "94791"
+    },
+    "contact": {
+        "phone": "001-629-232-2411x264",
+        "servicePhone": "800714169"
+    },
+    "birthday": "1958-21-11",
+    "ip": "142.208.11.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear them pick.\nYou family need food pattern. Walk finish word former person body.\nAnswer forward value write. Edge inside miss order blue. Catch consumer institution article.",
+        "bio": "Television modern senior few information job population particular. Strong from five soldier. Push until place rest gun base PM."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
